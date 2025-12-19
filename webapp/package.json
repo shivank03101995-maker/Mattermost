@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@mattermost/compass-icons": "0.1.49",
+    "minimatch": "5.1.6",
     "typescript": "5.6.3"
   },
   "devDependencies": {
